@@ -1,0 +1,20 @@
+# 公式資料 PDF（第三者開示禁止）
+*.pdf
+
+# 下書き・ドキュメント用書き出し画像
+show-me-model-dev-doc.html
+fig*.png
+
+# 質問・提出・実行出力 JSON（誤コミット防止）
+questions.json
+submission.json
+retrieval_config.json
+generation_config.json
+
+# エディタ・Jupyter・OS 自動生成ファイル
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
